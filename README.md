@@ -39,6 +39,8 @@ Use `/anomalies rewards-on` or `/anomalies rewards-off` to change rewards. If yo
 
 The [plugin directory](Plugin/FactoryAnomalies) contains the release source, descriptor and editable Unreal packages. [Tools](Tools) contains authoring or build helpers. The original scripts assume the development workspace layout and local SDK paths. Supply your own matching Satisfactory SDK, SML and dependencies. Do not install this checkout as a Steam build. Use the release ZIP for play.
 
+[Original art and audio inputs](ArtSource) for this module are stored separately from the editable plugin.
+
 ## Support
 
 [Report an issue](https://github.com/darylbwickham-design/FactoryAnomalies/issues/new) with the game build, plugin versions, renderer, reproduction steps and relevant log lines. Remove personal paths and account details.
