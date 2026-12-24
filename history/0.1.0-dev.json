@@ -1,0 +1,5 @@
+{
+  "Source/FactoryAnomalies/FactoryAnomalies.Build.cs": "8b06e5699ad3bb563dda65c23e7d2261e7de080643e9b6c5e1d6118f2de8c208",
+  "Source/FactoryAnomalies/Private/AnomalyDiscovery.cpp": "3368e723e2e446b1a9b3a805b760abf7c592c6e3da1aa90a556f403c90155332",
+  "Source/FactoryAnomalies/Public/AnomalyDiscovery.h": "90caab976c97d7eb2ad9a72018b3b7cbdc6f620f1b163725066b566a69c2f171"
+}
