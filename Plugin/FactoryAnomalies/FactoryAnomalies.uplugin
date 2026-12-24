@@ -1,0 +1,30 @@
+{
+  "FileVersion": 3,
+  "Version": 5,
+  "VersionName": "0.4.1-dev",
+  "SemVersion": "0.4.1",
+  "FriendlyName": "Factory Anomalies",
+  "Description": "Optional appearance and discovery rewards for factory collectibles.",
+  "CreatedBy": "LumiCon",
+  "GameVersion": ">=588266 <588267",
+  "CanContainContent": true,
+  "Modules": [
+    {
+      "Name": "FactoryAnomalies",
+      "Type": "Runtime",
+      "LoadingPhase": "PostDefault"
+    }
+  ],
+  "Plugins": [
+    {
+      "Name": "SML",
+      "Enabled": true,
+      "SemVersion": "^3.12.1"
+    },
+    {
+      "Name": "FactoryParts",
+      "Enabled": true,
+      "SemVersion": "^0.4.1"
+    }
+  ]
+}
